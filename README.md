@@ -7,7 +7,7 @@
 💻 **Full-Stack & Systems Engineer**  
 🎓 **BCA (Class of 2027)** · 🚀 **Open to SDE Intern & Full Stack Roles (Remote / Hybrid)**  
 🤖 Architecting autonomous AI pipelines, algorithmic trading engines, distributed ledgers & core systems  
-🔭 **Shipped & Live:** [Portify SaaS](https://github.com/SHIVA-TIWARI2403/portify) · [Systems Lab](https://github.com/SHIVA-TIWARI2403/build-your-own-x-lab) · [Milo](https://milosathi.netlify.app) · [ToolMatrix AI](https://shiva-tiwari2403.github.io/ai-tool-matrix/) · [StackLens](https://github.com/SHIVA-TIWARI2403/stacklens)  
+🔭 **Shipped & Live:** [Portify SaaS](https://github.com/SHIVA-TIWARI2403/portify) · [Systems Lab](https://github.com/SHIVA-TIWARI2403/build-your-own-x-lab) · [Milo](https://milosathi.netlify.app) · [ToolMatrix AI](https://shiva-tiwari2403.github.io/ai-tool-matrix/) · [StackLens](https://stacklens-coral.vercel.app)  
 🍀 Passionate about low-level system internals, full-stack scalability, AI workflows, and clean software architecture
 
 ---
@@ -32,6 +32,9 @@
   <a href="https://github.com/SHIVA-TIWARI2403/portify" target="_blank">
     <img src="https://img.shields.io/badge/Portify%20Live-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Portify Live" />
   </a>
+  <a href="https://stacklens-coral.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/StackLens%20Live-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="StackLens Live" />
+  </a>
 </p>
 
 ---
@@ -54,11 +57,11 @@
 
 ---
 
-### 🔍 3. [StackLens — Hacker-Grade Web Tech Inspector](https://github.com/SHIVA-TIWARI2403/stacklens) *(Web Security Flagship)*
-> A hacker-grade web reconnaissance and architecture inspector. Scans 100+ technologies across any URL, decrypts Content Security Policies (CSP), audits security postures (HSTS, clickjacking prevention), and generates AI architectural breakdowns.
+### 🔍 3. [StackLens — Hacker-Grade Web Tech Inspector](https://stacklens-coral.vercel.app) *(Production Live · Web Security Flagship)*
+> A hacker-grade web reconnaissance and architecture inspector. Scans 100+ technologies across any URL, decrypts Content Security Policies (CSP), audits security postures (HSTS, clickjacking prevention), tracks Server Origin IP/Geolocation, DNS nameservers & SSL/TLS certificate expiry, runs head-to-head **Compare Mode** stack battles, and generates AI architectural breakdowns.
 
-- **Stack:** Next.js 14 · TypeScript · Tailwind CSS · Cheerio · Web Security Auditing · Vercel Edge
-- 🔗 **[📦 View Repository](https://github.com/SHIVA-TIWARI2403/stacklens)**
+- **Stack:** Next.js 14 · TypeScript · Tailwind CSS · Cheerio · TLS/DNS Recon · Web Security Auditing · Vercel Edge
+- 🔗 **[🌐 Launch Live Demo](https://stacklens-coral.vercel.app)** &nbsp;·&nbsp; **[📦 View Repository](https://github.com/SHIVA-TIWARI2403/stacklens)**
 
 ---
 
